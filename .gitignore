@@ -1,0 +1,19 @@
+# raw and intermediate data never go into git
+data/matchup/
+data/earthcare/
+data/ahi/
+data/ptree/
+data/era5/
+*.parquet
+*.h5
+*.nc
+*.npz.part
+logs/
+.secrets/
+__pycache__/
+*.pyc
+.venv/
+# generated outputs
+out/
+figures/
+tables/

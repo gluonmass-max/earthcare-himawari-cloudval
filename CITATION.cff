@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and record the commit used in your analysis."
+title: "EarthCARE–Himawari cloud product validation toolkit"
+type: software
+version: "1.0.0"
+authors:
+  - name: "earthcare-himawari-cloudval contributors"
+repository-code: "https://github.com/gluonmass-max/earthcare-himawari-cloudval"
+license: MIT
